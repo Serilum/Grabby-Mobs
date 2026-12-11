@@ -1,6 +1,6 @@
 package com.serilum.grabbymobs.util;
 
-import com.natamus.collective.functions.ConfigFunctions;
+import com.serilum.collective.functions.ConfigFunctions;
 import com.serilum.grabbymobs.config.ConfigHandler;
 import com.serilum.grabbymobs.data.GrabbingMob;
 import net.minecraft.server.level.ServerLevel;

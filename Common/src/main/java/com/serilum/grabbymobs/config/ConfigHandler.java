@@ -1,6 +1,6 @@
 package com.serilum.grabbymobs.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.grabbymobs.util.Reference;
 
 import java.util.Arrays;
